@@ -73,4 +73,4 @@ The project now contains the basic licence documentation required for the labora
 
 ### 8. Git Repository
 
-Repository URL: .https://github.com/Vessel-driod/swe311-lab01.git
+Repository URL:https://github.com/Dera-ux/Sweng-lab-311.git
